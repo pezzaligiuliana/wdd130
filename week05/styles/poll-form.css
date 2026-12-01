@@ -1,0 +1,118 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Merriweather", "cambria", serif;
+    font-size: 1rem;
+    color: #2d3142;
+    background-color: #fff;
+}
+
+header {
+    margin: 0 auto;
+    width: 100%;
+    max-width: 650px;
+}
+
+h1 {
+    margin: 1rem;
+    color: #4f5d75;
+    font-size: 1.5rem;
+    text-align: center;
+}
+
+form {
+    width: 100%;
+    max-width: 650px;
+    margin: 0 auto;
+    padding: 1rem;
+    border: 1px solid rgb(0 0 0 / 0.1);
+    border-radius: .5rem;
+    background-color: #F6F3F6;
+    display: grid;
+}
+
+fieldset {
+    display: grid;
+    gap: 1rem;
+    margin: 1rem;
+    padding: 1rem;
+    border: 1px solid rgb(0 0 0 / 0.1);
+}
+
+legend {
+    padding: 0.5rem;
+    color: #2d3142;
+    font-size: 1.3rem;
+}
+
+textarea {
+    font-family: Helvetica, Arial, sans-serif;
+}
+
+label {
+    text-align: right;
+    padding-right: 1rem;
+}
+
+input,
+select,
+textarea {
+    padding: 0.5rem;
+    font-size: 1.1rem;
+}
+
+input[type="checkbox"] {
+    width: 20px;
+    height: 20px;
+    vertical-align: bottom;
+}
+
+button {
+    margin: 1rem;
+    max-width: 200px;
+    justify-self: center;
+    background-color: #4f5d75;
+    color: #fff;
+    border: none;
+    border-radius: .5rem;
+    padding: 1rem;
+    font-size: 1.2rem;
+    cursor: pointer;
+}
+
+button:hover,
+button:focus-visible {
+    background-color: #ef8354;
+}
+
+footer {
+    margin: 1rem auto 0;
+    width: 100%;
+    max-width: 650px;
+    text-align: center;
+    font-size: 1rem;
+    color: #2d3142;
+    border-top: 1px solid #F6F3F6;
+}
+
+.form-item {
+    display: grid;
+    align-items: center;
+}
+
+.label-wide {
+    grid-template-columns: 3fr 1fr;
+    margin: 0.5rem 0;
+}
+
+.label-narrow {
+    grid-template-columns: 1fr 2fr;
+}
+
+.places label {
+    padding-right: 9em;
+}
