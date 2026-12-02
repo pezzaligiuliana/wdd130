@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Basic Quiz Form</title>
+    <link rel="stylesheet" href="styles/quiz.css">
+</head>
+
+<body>
+    <main class="box">
+        <h1>✅ Basic HTML and CSS Quiz</h1>
+        <form class="box">
+            <div class="quiz-item box">
+                <label for="q1">1. What does the acronym HTML stand for?</label>
+                <input type="text" id="q1" name="q1">
+            </div>
+            <div class="quiz-item box">
+                <label for="q2">2. Explain the difference between a block-level element and an inline element in HTML, and give one example of each. </label>
+                <textarea id="q2" name="q2"></textarea>
+            </div>
+            <div class="quiz-item box">
+                <label for="q3">3. Which HTML tag is used to create a clickable hyperlink?</label>
+                <select id="q3" name="q3">
+                    <option value="" disabled selected>Choose One ...</option>
+                    <option value="link">&lt;link&gt;</option>
+                    <option value="a">&lt;a&gt;</option>
+                    <option value="url">&lt;url&gt;</option>
+                </select>
+            </div>
+            <div class="quiz-item box">
+                <label for="q4">4. What is the total width (in pixels) of this box given the CSS below? </label>
+                <code class="box">div { width: 100px; padding: 10px; }</code>
+                <input type="text" id="q4" name="q4">
+            </div>
+            <button type="submit">Submit Quiz</button>
+        </form>
+    </main>
+</body>
+
+</html>
