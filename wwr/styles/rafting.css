@@ -83,7 +83,9 @@ h2 {
 nav,
 p,
 section,
-article {
+article,
+.map-con,
+.call-action {
     margin: 16px;
     padding: 3px;
 }
