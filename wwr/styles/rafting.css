@@ -37,7 +37,6 @@ header {
     align-items: center;
     box-shadow: 0 6px 6px -6px rgb(from var(--primary-color) r g b / 35%);
     background-color: #fff;
-    ;
 }
 
 #sticky-header {
@@ -452,6 +451,7 @@ figcaption {
     background-color: var(--secondary-color);
     color: var(--primary-color);
     padding: 1em;
+    border-radius: 10px;
 }
 
 .form-home {
@@ -505,6 +505,7 @@ figcaption {
 
 /*Table*/
 table {
+    width: 100%;
     border: 2px solid var(--primary-color);
     border-collapse: collapse;
     letter-spacing: 1px;
