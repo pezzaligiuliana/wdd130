@@ -36,7 +36,14 @@ header {
     grid-template-columns: auto 1fr;
     align-items: center;
     box-shadow: 0 6px 6px -6px rgb(from var(--primary-color) r g b / 35%);
+    background-color: #fff;
     ;
+}
+
+#sticky-header {
+    position: sticky;
+    top: 0;
+    z-index: 3;
 }
 
 .logo {
@@ -112,7 +119,7 @@ footer p {
     position: relative;
 }
 
-.hero image {
+.hero img {
     display: block;
     width: 100%;
     height: auto;
@@ -311,7 +318,8 @@ form textarea {
 
 /*Form Button*/
 
-.contact form button {
+.contact form button,
+.newsletter form button {
     width: 100%;
     padding: .75em;
     font-size: 1rem;
@@ -323,7 +331,8 @@ form textarea {
     cursor: pointer;
 }
 
-.contact button:hover {
+.contact button:hover,
+.newsletter button:hover {
     background-color: var(--accent2-color);
 }
 
@@ -350,4 +359,179 @@ figcaption {
     text-align: center;
     margin-top: 0.5rem;
     font-size: 15px;
+}
+
+/*----------------------------- Home -------------------------*/
+
+/*Hero - Call to Action*/
+.h-index h1 {
+    position: absolute;
+    top: 20px;
+    left: 50px;
+    width: 70%;
+    padding: 8px;
+    text-align: center;
+    opacity: 0.85;
+    background-color: var(--accent1-color);
+    color: var(--secondary-color);
+}
+
+.call-action {
+    position: absolute;
+    top: 80px;
+    right: 20px;
+    padding: .85rem;
+    opacity: 0.92;
+    font-size: 1em;
+    background-color: var(--primary-color);
+    border-radius: 20px;
+    border: 1px solid rgb(from var(--secondary-color) r g b / 10%);
+}
+
+.call-action a,
+.contact-action a {
+    text-decoration: none;
+    color: var(--secondary-color);
+    font-size: large;
+}
+
+.call-action:hover,
+.contact-action a:hover {
+    border: 2px solid rgb(from var(--secondary-color) r g b / 10%);
+    background-color: var(--accent2-color);
+    color: #fff;
+}
+
+/*Purpose and Offers*/
+.home-content {
+    display: grid;
+    padding: 1em 0;
+    margin: 0;
+
+}
+
+.home-content img {
+    width: 350px;
+    border-radius: 10px;
+}
+
+.home-content h2 {
+    text-align: center;
+}
+
+.purpose,
+.offer {
+    margin: 2em 0;
+    text-align: left;
+    align-items: center;
+}
+
+.purpose {
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    gap: 2em;
+
+}
+
+.offer {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 2em;
+}
+
+.offer img {
+    order: 2;
+}
+
+/* form */
+.newsletter form {
+    position: absolute;
+    top: 30px;
+    right: 50px;
+    opacity: 0.95;
+    background-color: var(--secondary-color);
+    color: var(--primary-color);
+    padding: 1em;
+}
+
+.form-home {
+    display: grid;
+    margin: 1rem;
+}
+
+.form-header {
+    text-align: center;
+    width: 300px;
+}
+
+/*----------------------------- Trips -------------------------*/
+.trips {
+    display: grid;
+}
+
+.trips h1,
+.contact-action,
+.trip-descriptions article {
+    text-align: center;
+    padding-top: 1.5rem;
+
+}
+
+.contact-action {
+    background-color: var(--secondary-color);
+    margin: 1rem 0;
+    padding: 2rem;
+}
+
+.contact-action a {
+    background-color: var(--accent1-color);
+    padding: .5rem .85rem;
+
+}
+
+.trip-descriptions {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+}
+
+.trip-descriptions img {
+    width: 100%;
+}
+
+.trip-descriptions article {
+    padding: 1em;
+    box-shadow: 0 0 10px var(--accent2-color);
+}
+
+/*Table*/
+table {
+    border: 2px solid var(--primary-color);
+    border-collapse: collapse;
+    letter-spacing: 1px;
+}
+
+th,
+td {
+    border: 1px solid var(--primary-color);
+    padding: 8px 12px;
+    text-align: center;
+}
+
+thead tr {
+    background-color: var(--primary-color);
+    color: #fff;
+}
+
+tr:nth-child(even) {
+    background-color: var(--secondary-color);
+}
+
+tr:hover {
+    background-color: var(--accent1-color);
+    color: #fff;
+}
+
+.info-table h2 {
+    padding: 1em;
+    text-align: center;
 }

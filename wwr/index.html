@@ -11,8 +11,8 @@
 </head>
 
 <body>
-    <header>
-        <a href="#"><img src="images/exciting-expeditions-logo.png" alt="Exciting Expeditions Rafting" class="logo"></a>
+    <header id="sticky-header">
+        <a href="http://https://pezzaligiuliana.github.io/wdd130/wwr"><img src="images/exciting-expeditions-logo.png" alt="Exciting Expeditions Rafting" class="logo"></a>
         <nav>
             <ul class="navigation">
                 <li><a class="current" href="index.html">Home</a></li>
@@ -24,45 +24,45 @@
     </header>
 
     <main>
-        <div class="hero">
-            <img src="images/hero.webp" alt="Hero image - people drafting">
-            <h1>Exciting Expeditions Rafting</h1>
-            <article>
-                <img src="images/happy-person.webp" alt="Happy employee">
-                <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Illum repellat tempora, at, provident architecto necessitatibus ea ad consequuntur laborum autem delectus. Dolorum numquam impedit incidunt voluptatem veritatis neque itaque pariatur?</p>
-            </article>
+        <div class="hero h-index">
+            <img src="images/index/home_hero.webp" alt="Hero image - people drafting">
+            <h1 class>Your Next Great River Story Starts Here</h1>
+            <section class="call-action">
+                <a href="trips.html" target="_blank">Choose Your Adventure!</a>
+            </section>
         </div>
-
-        <section class="history about">
-            <h2>History</h2>
-            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Accusantium sapiente obcaecati voluptatem libero excepturi nostrum quas, accusamus ab ex nesciunt laudantium praesentium reiciendis sunt corporis dolorem fuga impedit laborum odit.</p>
-            <img src="images/history-image.webp" alt="happy people posing">
-            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Accusantium sapiente obcaecati voluptatem libero excepturi nostrum quas, accusamus ab ex nesciunt laudantium praesentium reiciendis sunt corporis dolorem fuga impedit laborum odit.</p>
+        <section class="home-content">
+            <div class="purpose">
+                <img src="images/index/home1.webp" alt="paddles on the river">
+                <div>
+                    <h2>Connecting People With the Wild River</h2>
+                    <p>At Exciting Expeditions Rafting, our mission is to make the thrill of white water rafting safe, accessible, and unforgettable for everyone. Guided by certified river experts, we combine top-tier safety standards with a deep respect for nature so you can focus on enjoying every wave and creating lasting memories.</p>
+                </div>
+            </div>
+            <div class="offer">
+                <img src="images/index/home2.webp" alt="helmets and jackets on the river">
+                <div>
+                    <h2>Adventures Tailored to Every Explorer</h2>
+                    <p>Whether you are looking for a calm scenic float with your family or an adrenaline-pumping Class IV rapid challenge, we have the right trip for you. We offer half-day, full-day, and multi-day guided expeditions, with all professional rafting gear and safety equipment included.</p>
+                </div>
+            </div>
         </section>
-
-        <section class="adventure about">
-            <h2>Adventure Awaits You!</h2>
-            <figure>
-                <img src="images/adventure1.webp" alt="Manavgat River Rafting" />
-                <figcaption>Manavgat River</figcaption>
-            </figure>
-            <figure>
-                <img src="images/adventure2.webp" alt="Adventure River Rafting" />
-                <figcaption>Adventure River</figcaption>
-            </figure>
-            <figure>
-                <img src="images/adventure3.webp" alt="Klamath River Rafting" />
-                <figcaption>Klamath River</figcaption>
-            </figure>
-            <figure>
-                <img src="images/adventure4.webp" alt="Köprüçay River Rafting" />
-                <figcaption>Köprüçay River</figcaption>
-            </figure>
-            <figure>
-                <img src="images/adventure5.webp" alt="Iguazú River rafting" />
-                <figcaption>Iguazú River</figcaption>
-            </figure>
-        </section>
+        <div class="hero newsletter">
+            <img src="images/index/home_form.webp" alt="White Water Rafting">
+            <form class="newsletter">
+                <div class="form-header">
+                    <h2>Don't Miss the Next Wave</h2>
+                    <p>Sign up for seasonal discounts, river updates, and exclusive trip offers.</p>
+                </div>
+                <div class="form-home"><label for="name">Name:</label>
+                    <input type="text" id="name" name="name" placeholder="Your Name" required>
+                </div>
+                <div class="form-home"><label for="useremail">Email:</label>
+                    <input type="email" id="useremail" name="useremail" placeholder="Your Email" required>
+                </div>
+                <button type="submit">Sign Up!</button>
+            </form>
+        </div>
     </main>
 
     <footer>
